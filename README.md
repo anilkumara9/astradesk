@@ -5,17 +5,6 @@
 AstraDesk is a rebuild of [saadkamal/opensky](https://github.com/saadkamal/opensky) v0.6.3 (MIT), renamed and rebuilt as AstraDesk. The upstream app is the base; this build fixes every known issue found in it and adds a layer of features on top: provider fallback, offline-first privacy mode, macros, dual-theme OCR grounding that refuses instead of guessing, a planner + verifier loop, a real-time safety guard, teach mode, a live screen stream, session history with a daily cloud-call cap, fuzzy local commands, task memory, a speed dashboard with measured local numbers, and a robot-head character as the visible agent. The full change log with verification evidence is in [REBUILD.md](REBUILD.md).
 
 <p align="center">
-  <a href="https://anilkumara9.github.io/astradesk/"><img src="docs/banner.png" width="100%" alt="AstraDesk — Your desktop, by voice or text."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/anilkumara9/astradesk/actions/workflows/ci.yml"><img alt="Build and test" src="https://github.com/anilkumara9/astradesk/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/anilkumara9/astradesk/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/anilkumara9/astradesk?include_prereleases&amp;color=2768ed&amp;label=download"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1767d6"></a>
-  <a href="docs/linux.md"><img alt="Omarchy setup" src="https://img.shields.io/badge/Omarchy-Hyprland-165d74"></a>
-</p>
-
-<p align="center">
   <a href="docs/languages/es.md">Español</a> ·
   <a href="docs/languages/fr.md">Français</a> ·
   <a href="docs/languages/de.md">Deutsch</a> ·
@@ -116,22 +105,6 @@ The whole presence is small and floating: a square robot head attached to one pi
 
 On Windows, Mac and Linux AppImage, choose **Check for Updates** from the tray or **Settings → Preferences**. AstraDesk asks before downloading and again before restarting. To hear about new releases automatically, turn on **Check GitHub daily for updates**. Keep the AppImage in a folder you can write to. The Linux archive and source builds open the release page for manual updates.
 
-## Demos
-
-Shopping by voice: find a pink Instax Mini 13, pull up the reviews, add it to the cart, stop there.
-
-[![Watch the 33-second AstraDesk demo of shopping by voice on Linux](docs/demo/shopping-preview.jpg)](https://anilkumara9.github.io/astradesk/#demo)
-
-[**Watch with captions · 33 seconds**](https://anilkumara9.github.io/astradesk/#demo) · [Download the MP4](https://anilkumara9.github.io/astradesk/demo/shopping.mp4)
-
-From 2048 to a new wallpaper: hand over a game, put a screenshot beside a poem, plan a night of stargazing, pick a desktop background.
-
-[![Play the 3 minute 40 second AstraDesk desktop demo on Linux](docs/demo/stargazing-preview.jpg)](https://anilkumara9.github.io/astradesk/#stargazing)
-
-[**Watch with captions · 3 min 40 s**](https://anilkumara9.github.io/astradesk/#stargazing) · [MP4](https://anilkumara9.github.io/astradesk/demo/stargazing.mp4)
-
-These demos are upstream recordings, edited with shortened waits and a voiceover. For unedited timings, see [the latency tests](docs/latency.md).
-
 ## Quick start
 
 To try AstraDesk without an account or key, choose **Skip for now**, click the pill, type `label Hello` and press Enter. A label should appear on your screen. [More offline commands ↓](#local-commands)
@@ -155,21 +128,6 @@ Where global shortcuts work, press <kbd>Esc</kbd> during a task to stop. Press i
 
 Open **Settings → Connection → Language**. Leave it on **Automatic** to switch languages, or pick one for short voice commands and replies. Try typing `Desplázate hacia abajo`, `مرر للأسفل`, `Sogeza chini` or `向下滚动` in Automatic mode. All four scroll down locally. More complex requests depend on your model. For offline speech, use [multilingual Whisper](docs/local.md#add-voice-with-whisper).
 
-## Inside AstraDesk
-
-<table>
-<tr><td width="50%"><img src="docs/screenshots/command.png" alt="Light command bar with a typed calendar request and active ChatGPT model"></td><td width="50%"><img src="docs/screenshots/listening.png" alt="Dark listening bar with a calendar answer, waveform and stop control"></td></tr>
-<tr><td align="center">Type a request</td><td align="center">Ask out loud</td></tr>
-<tr><td><img src="docs/screenshots/connect.png" alt="ChatGPT sign-in detected and voice-capable model selected"></td><td><img src="docs/screenshots/permissions.png" alt="Permissions checklist for desktop control, screen capture and microphone"></td></tr>
-<tr><td align="center">Choose your connection and model</td><td align="center">Check permissions before listening</td></tr>
-<tr><td><img src="docs/screenshots/gemini.png" alt="Google Gemini Live connection with the model and screen sharing notice"></td><td><img src="docs/screenshots/openrouter-neon.png" alt="OpenRouter API connection and model selector"></td></tr>
-<tr><td align="center">Stream with Gemini Live</td><td align="center">Choose an OpenRouter model</td></tr>
-<tr><td><img src="docs/screenshots/studio.png" alt="MonstarX Studio with its local Qwen4 model and Whisper ready"></td><td><img src="docs/screenshots/minicpm.png" alt="MiniCPM Live showing the local server and screen sharing notice"></td></tr>
-<tr><td align="center">Use a model loaded in Studio</td><td align="center">Ask MiniCPM about your screen offline</td></tr>
-</table>
-
-These screenshots show AstraDesk on macOS with sample data. Permission checks vary by desktop.
-
 ## Choose a connection
 
 In **Settings → Connection → Help me choose** you get a recommendation, or pick a provider below. Whichever you pick as primary, the fallback chain retries the others you have configured if it fails, and privacy mode restricts everything to the local rows.
@@ -180,7 +138,7 @@ In **Settings → Connection → Help me choose** you get a recommendation, or p
 | Gemini Live · Google AI Studio                                                            | Streams audio and screen updates. Defaults to `gemini-4-live`.                                                                                                                                                           | [Google Gemini API key](https://aistudio.google.com/apikey)                                                                                                                                 |
 | Gemini Live · OpenRouter                                                                  | Streams to `google/gemini-3.8-live`.                                                                                                                                                                                     | [OpenRouter key](https://openrouter.ai/settings/keys) with realtime access (alpha)                                                                                                          |
 | OpenAI API · Realtime                                                                     | Streams audio and sends screenshots as you speak. Defaults to `gpt-realtime-2.1`.                                                                                                                                        | OpenAI API key with Realtime access. Billed separately from ChatGPT.                                                                                                                        |
-| [OpenAI-compatible API](docs/screenshots/custom.png) · [source build](#build-from-source) | Sends text and screenshots to your own Chat Completions endpoint.                                                                                                                                                        | Base URL, a model ID with image and tool support, and a key if required. Add [local Whisper](docs/local.md#add-voice-with-whisper) for voice.                                               |
+| OpenAI-compatible API · [source build](#build-from-source) | Sends text and screenshots to your own Chat Completions endpoint.                                                                                                                                                        | Base URL, a model ID with image and tool support, and a key if required. Add [local Whisper](docs/local.md#add-voice-with-whisper) for voice.                                               |
 | Vercel AI Gateway                                                                         | Sends text and a screenshot on demand. Defaults to `google/gemini-4-neon-fast`.                                                                                                                                          | [AI Gateway key](https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fapi-keys) and optional [local Whisper](docs/local.md#add-voice-with-whisper) for voice.                         |
 | OpenRouter API                                                                            | Sends a prompt or voice clip with a screenshot. Defaults to `google/gemini-4-neon` when available.                                                                                                                       | [OpenRouter key](https://openrouter.ai/settings/keys) and a [model](https://openrouter.ai/models) that supports images and tools. Look for **Voice** for audio.                             |
 | Ollama                                                                                    | Local commands and screen questions. Add Whisper for speech.                                                                                                                                                             | [Ollama](https://ollama.com/) with `qwen3-vl:2b-instruct` or another installed vision model.                                                                                                |
@@ -193,8 +151,8 @@ In **Settings → Connection → Help me choose** you get a recommendation, or p
 - **ChatGPT.** Select **Sign in** or run `codex login`. AstraDesk keeps Codex ready between requests. On supported models, choosing **Fast** or **Ultrafast** also shortens the pause that ends a command from 360 to 260 ms. Both can use more of your allowance. If you pause mid-sentence, stick with **Use Codex settings**. A failed request never switches you to API billing.
 - **Gemini Live.** Click the head to start sharing. The stop dot ends both streams. In text-only mode, AstraDesk sends images on demand. Replies appear as text in the pill.
 - **OpenAI Realtime.** Try GPT-Realtime-2.1 mini for short commands. AstraDesk uploads a screenshot when you start speaking and sends a fresh one if the screen has changed by the time you pause. Select a model or enter its ID. A saved choice overrides `ASTRADESK_MODEL`.
-- **OpenAI-compatible API.** Open [Settings → Connection](docs/screenshots/custom.png) and enter the model ID your gateway uses. With `https://gateway.example.com/v1` as the base URL, AstraDesk sends requests to `/v1/chat/completions`. For a server on this computer, you can use an address like `http://127.0.0.1:8080/v1`. Leave the key blank for a server that accepts anonymous requests. For voice, start [local Whisper](docs/local.md#add-voice-with-whisper) and click **Refresh**. [What the server receives and how to set an environment key](SECURITY.md#custom-gateways).
-- **Vercel AI Gateway.** In **Settings → Connection**, choose **Vercel AI Gateway**, paste your gateway key and [pick a model](docs/screenshots/vercel.png). The default is Gemini 4 Neon Fast. It uses a higher-priced tier. For continuous voice and video, use **Gemini Live · Google AI Studio** with a Google key. The list shows models that advertise image input and tool calls. You can also enter a custom `provider/model` ID. For voice, start [Whisper](docs/local.md#add-voice-with-whisper) and click **Refresh**. Audio stays on your computer. Vercel and the model provider receive the transcript and screen images when you need the model.
+- **OpenAI-compatible API.** Open Settings → Connection and enter the model ID your gateway uses. With `https://gateway.example.com/v1` as the base URL, AstraDesk sends requests to `/v1/chat/completions`. For a server on this computer, you can use an address like `http://127.0.0.1:8080/v1`. Leave the key blank for a server that accepts anonymous requests. For voice, start [local Whisper](docs/local.md#add-voice-with-whisper) and click **Refresh**. [What the server receives and how to set an environment key](SECURITY.md#custom-gateways).
+- **Vercel AI Gateway.** In **Settings → Connection**, choose **Vercel AI Gateway**, paste your gateway key and pick a model. The default is Gemini 4 Neon Fast. It uses a higher-priced tier. For continuous voice and video, use **Gemini Live · Google AI Studio** with a Google key. The list shows models that advertise image input and tool calls. You can also enter a custom `provider/model` ID. For voice, start [Whisper](docs/local.md#add-voice-with-whisper) and click **Refresh**. Audio stays on your computer. Vercel and the model provider receive the transcript and screen images when you need the model.
 - **API keys.** Paste your key in Settings or set `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY` or `OPENAI_API_KEY` before launch. Both OpenRouter options share one key. Switching providers turns off automatic listening until you enable it again. Environment variables use the `ASTRADESK_` prefix; the old `OPENSKY_` prefix still works as a deprecated fallback.
 - **Ollama.** Start Ollama, run `ollama pull qwen3-vl:2b-instruct` and select the model in Settings. AstraDesk connects to `127.0.0.1:11434`. Disable Ollama's cloud features for offline use.
 
