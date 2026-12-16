@@ -5,12 +5,12 @@
 AstraDesk is a rebuild of [saadkamal/opensky](https://github.com/saadkamal/opensky) v0.6.3 (MIT), renamed and rebuilt as AstraDesk. The upstream app is the base; this build fixes every known issue found in it and adds a layer of features on top: provider fallback, offline-first privacy mode, macros, dual-theme OCR grounding that refuses instead of guessing, a planner + verifier loop, a real-time safety guard, teach mode, a live screen stream, session history with a daily cloud-call cap, fuzzy local commands, task memory, a speed dashboard with measured local numbers, and a robot-head character as the visible agent. The full change log with verification evidence is in [REBUILD.md](REBUILD.md).
 
 <p align="center">
-  <a href="https://Akshu1245.github.io/astradesk/"><img src="docs/banner.png" width="100%" alt="AstraDesk — Your desktop, by voice or text."></a>
+  <a href="https://anilkumara9.github.io/astradesk/"><img src="docs/banner.png" width="100%" alt="AstraDesk — Your desktop, by voice or text."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akshu1245/astradesk/actions/workflows/ci.yml"><img alt="Build and test" src="https://github.com/Akshu1245/astradesk/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/Akshu1245/astradesk/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/Akshu1245/astradesk?include_prereleases&amp;color=2768ed&amp;label=download"></a>
+  <a href="https://github.com/anilkumara9/astradesk/actions/workflows/ci.yml"><img alt="Build and test" src="https://github.com/anilkumara9/astradesk/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/anilkumara9/astradesk/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/anilkumara9/astradesk?include_prereleases&amp;color=2768ed&amp;label=download"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1767d6"></a>
   <a href="docs/linux.md"><img alt="Omarchy setup" src="https://img.shields.io/badge/Omarchy-Hyprland-165d74"></a>
 </p>
@@ -100,13 +100,13 @@ The whole presence is small and floating: a square robot head attached to one pi
 
 ## Download
 
-[Mac and Linux 0.6.2](https://github.com/Akshu1245/astradesk/releases/tag/v0.6.2) · [Mac and Linux SHA-256](https://github.com/Akshu1245/astradesk/releases/download/v0.6.2/SHA256SUMS) · [Windows 0.6.3](https://github.com/Akshu1245/astradesk/releases/tag/v0.6.3) · [Windows SHA-256](https://github.com/Akshu1245/astradesk/releases/download/v0.6.3/SHA256SUMS) · [Build from source](#build-from-source)
+[Mac and Linux 0.6.2](https://github.com/anilkumara9/astradesk/releases/tag/v0.6.2) · [Mac and Linux SHA-256](https://github.com/anilkumara9/astradesk/releases/download/v0.6.2/SHA256SUMS) · [Windows 0.6.3](https://github.com/anilkumara9/astradesk/releases/tag/v0.6.3) · [Windows SHA-256](https://github.com/anilkumara9/astradesk/releases/download/v0.6.3/SHA256SUMS) · [Build from source](#build-from-source)
 
 | Desktop               | Download                                                                                                                                                                                                                                   | First launch                                                                                                               |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/Akshu1245/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-mac-arm64.dmg) · [ZIP](https://github.com/Akshu1245/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-mac-arm64.zip)       | Open the DMG and drag AstraDesk to Applications.                                                                           |
-| Windows · x64         | [**Windows installer (.exe)**](https://github.com/Akshu1245/astradesk/releases/download/v0.6.3/AstraDesk-0.6.3-win-x64-Setup.exe) · [ZIP](https://github.com/Akshu1245/astradesk/releases/download/v0.6.3/AstraDesk-0.6.3-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `AstraDesk.exe`.                                                 |
-| Linux · x64           | [**AppImage**](https://github.com/Akshu1245/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-linux-x64.AppImage) · [tar.gz](https://github.com/Akshu1245/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-linux-x64.tar.gz)        | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./astradesk`. |
+| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/anilkumara9/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-mac-arm64.dmg) · [ZIP](https://github.com/anilkumara9/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-mac-arm64.zip)       | Open the DMG and drag AstraDesk to Applications.                                                                           |
+| Windows · x64         | [**Windows installer (.exe)**](https://github.com/anilkumara9/astradesk/releases/download/v0.6.3/AstraDesk-0.6.3-win-x64-Setup.exe) · [ZIP](https://github.com/anilkumara9/astradesk/releases/download/v0.6.3/AstraDesk-0.6.3-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `AstraDesk.exe`.                                                 |
+| Linux · x64           | [**AppImage**](https://github.com/anilkumara9/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-linux-x64.AppImage) · [tar.gz](https://github.com/anilkumara9/astradesk/releases/download/v0.6.2/AstraDesk-0.6.2-linux-x64.tar.gz)        | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./astradesk`. |
 
 **Using voice on Mac?** Use the current Mac download. Open **Settings → Permissions → Microphone** and click **Allow**. If the button says **Settings**, enable AstraDesk in **Privacy & Security → Microphone**, then quit and reopen the app. Choose a model marked **Voice** or **Live audio + video** in **Connection**.
 
@@ -120,15 +120,15 @@ On Windows, Mac and Linux AppImage, choose **Check for Updates** from the tray o
 
 Shopping by voice: find a pink Instax Mini 13, pull up the reviews, add it to the cart, stop there.
 
-[![Watch the 33-second AstraDesk demo of shopping by voice on Linux](docs/demo/shopping-preview.jpg)](https://Akshu1245.github.io/astradesk/#demo)
+[![Watch the 33-second AstraDesk demo of shopping by voice on Linux](docs/demo/shopping-preview.jpg)](https://anilkumara9.github.io/astradesk/#demo)
 
-[**Watch with captions · 33 seconds**](https://Akshu1245.github.io/astradesk/#demo) · [Download the MP4](https://Akshu1245.github.io/astradesk/demo/shopping.mp4)
+[**Watch with captions · 33 seconds**](https://anilkumara9.github.io/astradesk/#demo) · [Download the MP4](https://anilkumara9.github.io/astradesk/demo/shopping.mp4)
 
 From 2048 to a new wallpaper: hand over a game, put a screenshot beside a poem, plan a night of stargazing, pick a desktop background.
 
-[![Play the 3 minute 40 second AstraDesk desktop demo on Linux](docs/demo/stargazing-preview.jpg)](https://Akshu1245.github.io/astradesk/#stargazing)
+[![Play the 3 minute 40 second AstraDesk desktop demo on Linux](docs/demo/stargazing-preview.jpg)](https://anilkumara9.github.io/astradesk/#stargazing)
 
-[**Watch with captions · 3 min 40 s**](https://Akshu1245.github.io/astradesk/#stargazing) · [MP4](https://Akshu1245.github.io/astradesk/demo/stargazing.mp4)
+[**Watch with captions · 3 min 40 s**](https://anilkumara9.github.io/astradesk/#stargazing) · [MP4](https://anilkumara9.github.io/astradesk/demo/stargazing.mp4)
 
 These demos are upstream recordings, edited with shortened waits and a voiceover. For unedited timings, see [the latency tests](docs/latency.md).
 
@@ -241,7 +241,7 @@ Try `open downloads`, `next tab`, `zoom in`, `double click` and `bold the select
 Use Node.js 22.13 or newer and npm. On Linux, install the [desktop tools](docs/linux.md) first. `node_modules/` is not in the repo; `npm install` restores it.
 
 ```sh
-git clone https://github.com/Akshu1245/astradesk.git
+git clone https://github.com/anilkumara9/astradesk.git
 cd astradesk
 npm install
 npm start
@@ -258,7 +258,7 @@ npm start
 | `npm run test:gemini`          | Time a [Gemini Live request](docs/latency.md#run-it-yourself) with a simulated desktop. API charges may apply.                          |
 | `npm run test:local -- ollama` | [Test a local model](docs/latency.md#local-models) on the sample screenshots.                                                           |
 
-If you try AstraDesk on a new desktop, reports of which shortcuts worked and whether the clicks landed where you expected are welcome. [Report a bug](https://github.com/Akshu1245/astradesk/issues/new?template=bug.yml) or [find your way around the code](CONTRIBUTING.md).
+If you try AstraDesk on a new desktop, reports of which shortcuts worked and whether the clicks landed where you expected are welcome. [Report a bug](https://github.com/anilkumara9/astradesk/issues/new?template=bug.yml) or [find your way around the code](CONTRIBUTING.md).
 
 ## Verification
 
